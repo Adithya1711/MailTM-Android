@@ -176,7 +176,7 @@ fun MessageDetailContent(
                     }
 
                     if (message.to.isNotEmpty()) {
-                        Divider()
+                        HorizontalDivider()
                         Text(
                             text = "To",
                             style = MaterialTheme.typography.labelSmall,
@@ -191,7 +191,7 @@ fun MessageDetailContent(
                     }
 
                     if (message.cc.isNotEmpty()) {
-                        Divider()
+                        HorizontalDivider()
                         Text(
                             text = "CC",
                             style = MaterialTheme.typography.labelSmall,
@@ -223,7 +223,7 @@ fun MessageDetailContent(
         }
 
         item {
-            Divider()
+            HorizontalDivider()
         }
 
         item {

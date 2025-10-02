@@ -47,7 +47,7 @@ fun SettingsScreen(navController: NavController) {
                 }
             )
 
-            Divider()
+            HorizontalDivider()
 
             SettingItem(
                 title = "Auto Refresh",
@@ -61,7 +61,7 @@ fun SettingsScreen(navController: NavController) {
                 }
             )
 
-            Divider()
+            HorizontalDivider()
 
             SettingItem(
                 title = "About",
