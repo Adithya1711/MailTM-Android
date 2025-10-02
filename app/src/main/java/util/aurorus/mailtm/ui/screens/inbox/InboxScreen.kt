@@ -54,14 +54,6 @@ fun InboxScreen(
         viewModel.loadMessages()
     }
 
-    // Auto-refresh every 30 seconds when screen is visible
-    LaunchedEffect(Unit) {
-        while (true) {
-            delay(30000) // 30 seconds
-            viewModel.loadMessages()
-        }
-    }
-
     Scaffold(
         topBar = {
             TopAppBar(
