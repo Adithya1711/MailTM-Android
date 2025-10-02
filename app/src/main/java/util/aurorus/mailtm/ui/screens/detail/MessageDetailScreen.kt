@@ -30,7 +30,6 @@ import util.aurorus.mailtm.domain.model.Message
 import util.aurorus.mailtm.domain.repository.MailRepository
 import util.aurorus.mailtm.util.DateUtils
 import util.aurorus.mailtm.util.FileUtils
-import util.aurorus.mailtm.util.Resource
 import javax.inject.Inject
 
 @OptIn(ExperimentalMaterial3Api::class)
